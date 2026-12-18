@@ -52,6 +52,22 @@
         <priority>0.5</priority>
     </url>
 
+    <!-- Awake — macOS menu bar app that keeps a Mac awake (site lives in the
+         oneamitj/awake repo, which also publishes /awake/sitemap.xml). -->
+    <url>
+        <loc>https://amitj.me/awake/</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <url>
+        <loc>https://amitj.me/awake/llms.txt</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
+    </url>
+
     <!-- oneread — self-hosted text-to-speech (subdomain; also publishes its own
          sitemap at https://oneread.amitj.me/sitemap.xml). /about is the
          server-rendered page that explains the app; / is the React shell. -->
