@@ -1,0 +1,1 @@
+[{"relation":["delegate_permission/common.get_login_creds","delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"dev.passwalt.prftest","sha256_cert_fingerprints":["C6:7F:B1:35:8D:6C:81:E1:E1:AF:5A:E1:77:6C:7C:9A:45:FA:2F:A6:9E:37:F5:B5:33:A9:74:9E:19:CB:0E:A0"]}}]
