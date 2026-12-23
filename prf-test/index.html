@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Passwalt passkey secret test</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 44rem; margin: 2rem auto; padding: 0 1rem; }
+  h1 { font-size: 1.4rem; margin-bottom: 0.25rem; }
+  p { margin-top: 0; }
+  .controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0; }
+  button, select { font: inherit; padding: 0.5rem 0.9rem; min-height: 2.75rem; }
+  pre { font: 13px/1.5 ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; padding: 0.75rem; border: 1px solid; border-radius: 0.5rem; min-height: 8rem; }
+</style>
+</head>
+<body>
+<h1>Passkey secret test</h1>
+<p>Create a test passkey here, or use one made on another device. Two passkeys never match each other; the same passkey should show the same two secrets everywhere.</p>
+<div class="controls">
+  <label for="attachment">Store new passkey in</label>
+  <select id="attachment">
+    <option value="">let me choose</option>
+    <option value="platform">this device or its password manager</option>
+    <option value="cross-platform">security key or phone</option>
+  </select>
+</div>
+<div class="controls">
+  <button id="create" type="button">Create test passkey</button>
+  <button id="use" type="button">Use a passkey</button>
+  <button id="copy" type="button">Copy results</button>
+</div>
+<pre id="log" aria-live="polite"></pre>
+<script src="config.js"></script>
+<script src="prf.js"></script>
+</body>
+</html>
